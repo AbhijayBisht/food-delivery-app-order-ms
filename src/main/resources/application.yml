@@ -1,0 +1,16 @@
+server:
+  port: 9094
+
+spring:
+  profiles:
+   active: dev
+  application:
+    name: ORDER-SERVICE
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/orderdb
+      host: localhost        # MongoDB server host
+      port: 27017            # Default MongoDB port
+      database: orderdb      # Your database name
+      repositories:
+        enabled: true
